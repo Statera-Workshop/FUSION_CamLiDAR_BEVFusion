@@ -1,0 +1,17 @@
+{
+ "name": "fus4_bevfusion",
+ "group": "P4_FUSION3D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the wrong-frame reference",
+ "metric": "val mAP (3 classes, centre distance < 1 m)",
+ "value": 0.8823,
+ "chance": 0.0002,
+ "first10_loss": 2.36651,
+ "last10_loss": 0.71668,
+ "gpu_h": 0.115,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 16:28",
+ "notes": "BEVFusion (Liu et al. 2023): camera features lifted with a predicted depth distribution into the same bird's-eye view as the LiDAR features, joined by a convolutional fuser; class AP [0.949, 0.852, 0.847]; with the image of another frame 0.2760; 10000 steps, batch 8; LiDAR only, same steps 0.8313 [0.936, 0.804, 0.754] (information, not part of the verdict); peak VRAM 2.3 GiB; seed 777"
+}
